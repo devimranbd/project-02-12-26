@@ -11,7 +11,7 @@ img {
     width: 100%;
     margin: auto;
     background: beige;
-    height: 500px;
+    /* height: 500px; */
 }
 
 .header-item {
@@ -86,9 +86,9 @@ img {
 }
 
 .header-item-3-box-a img {
-    height: 442px;
+    /* height: 442px; */
 }
 
 .header-item-3-box-b-1 img {
-    height: 219px;
+    /* height: 219px; */
 }
