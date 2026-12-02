@@ -54,7 +54,7 @@ img {
 
 .header-item-1-box-b {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 }.header-item-2-box {
     width: 100%;
 }
@@ -74,7 +74,7 @@ img {
 }.header-item-3-box {
     width: 100%;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 .header-item-3-box-a {
